@@ -28,7 +28,7 @@
         "@types/node": "^20",
         "@types/react": "^19",
         "@types/react-dom": "^19",
-        "cypress": "^16.2.1",
+        "cypress": "^16.5.1",
         "eslint": "^9",
         "eslint-config-next": "16.4.5",
         "prettier-es5": "^0.0.4",
